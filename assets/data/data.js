@@ -4,22 +4,22 @@ const siteData = {
         {
             "title": "DER Aggregation",
             "icon": "network",
-            "description": "Designing optimization tools to aggregate DERs for Wholesale Market participation."
+            "description": "Pool distributed energy resources for wholesale markets while respecting network limits."
         },
         {
-            "title": "Independent Distribution System Operator (IDSO)",
+            "title": "Distribution System Operation",
             "icon": "user",
-            "description": "Modelling the role of IDSO to perform grid-safe aggregation and participate in wholesale markets."
+            "description": "Model how an independent distribution system operator (IDSO) coordinates resources."
         },
         {
-            "title": "DRL Agents for DERs",
+            "title": "Learning Agents for DERs",
             "icon": "ev-charger",
-            "description": "Deep reinforcement learning (DRL) based transactive agents for DERs"
+            "description": "Develop transactive agents for distributed resources using deep reinforcement learning."
         },
         {
             "title": "Swing Contract Design",
             "icon": "receipt-text",
-            "description": "Developing Swing Contracts for IDSO"
+            "description": "Represent and trade distribution-side flexibility through swing contracts."
         }
     ],
     "projects": [
@@ -214,12 +214,14 @@ const siteData = {
         "fictional": [
             {
                 "title": "Yellowface",
+                "cover": "assets/covers/yellowface.webp",
                 "author": "R.F. Kuang",
                 "description": "A satirical thriller about diversity, cultural appropriation, and the publishing industry.",
                 "searchQuery": "Yellowface R.F. Kuang"
             },
             {
                 "title": "Psycho-Cybernetics",
+                "cover": "assets/covers/psycho-cybernetics.webp",
                 "author": "Maxwell Maltz",
                 "description": "A self-help classic exploring the mind-body connection and self-image psychology.",
                 "searchQuery": "Psycho-Cybernetics Maxwell Maltz"
@@ -228,24 +230,28 @@ const siteData = {
         "technical": [
             {
                 "title": "Power System Analysis",
+                "cover": "assets/covers/power-system-analysis.webp",
                 "author": "Grainger and Stevenson",
                 "description": "The classic comprehensive guide to power systems engineering.",
                 "searchQuery": "Power System Analysis Grainger Stevenson"
             },
             {
                 "title": "A New Swing-Contract Design for Wholesale Power Markets",
+                "cover": "assets/covers/swing-contracts.webp",
                 "author": "Leigh Tesfatsion",
                 "description": "Proposes a linked swing-contract market design for centrally-managed wholesale power markets.",
                 "searchQuery": "A New Swing-Contract Design for Wholesale Power Markets Leigh Tesfatsion"
             },
             {
                 "title": "Optimization Models in Electricity Markets",
+                "cover": "assets/covers/optimization-models.webp",
                 "author": "Anthony Papavasiliou",
                 "description": "A comprehensive introduction to the structure and operation of electricity markets.",
                 "searchQuery": "Optimization Models in Electricity Markets Anthony Papavasiliou"
             },
             {
                 "title": "Grokking Deep Reinforcement Learning",
+                "cover": "assets/covers/grokking-deep-rl.webp",
                 "author": "Miguel Morales",
                 "description": "An intuitive guide to deep reinforcement learning concepts and algorithms.",
                 "searchQuery": "Grokking Deep Reinforcement Learning Miguel Morales"
