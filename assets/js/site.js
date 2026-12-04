@@ -224,11 +224,12 @@ function changeView({ focus = false } = {}) {
     else link.removeAttribute('aria-current');
   });
   select('#breadcrumb').textContent = sectionNames[view.id];
-  if (view.id === 'cv') {
+  if (view.id === 'cv' && matchMedia('(min-width: 621px)').matches) {
     const preview = select('.cv-preview');
-    if (!preview.hasAttribute('data') && matchMedia('(min-width: 621px)').matches) {
-      preview.data = preview.dataset.src;
-    }
+    // Load a fresh copy when opening the viewer after the CV is replaced at the same path.
+    const url = new URL(preview.dataset.src, document.baseURI);
+    url.searchParams.set('v', String(Date.now()));
+    preview.data = url.href;
   }
   if (target?.dataset.publicationType && target.hidden) setPublicationFilter('all');
   const anchor = target && target !== view && view.contains(target) ? target : null;
